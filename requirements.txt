@@ -7,23 +7,23 @@ mysql-connector-python
 
 # cài thư viện mysql
 
-pip install mysql-connector-python
+ mysql-connector-python
 
-pip install ultralytics
+ ultralytics
 
 # thư viện gemini
-pip install google-generativeai
+ google-generativeai
 
-pip install plotly
+ plotly
 
 
 
 
 # Nếu bạn có requirements.txt
 
-pip install -r requirements.txt
+# pip install -r requirements.txt
 
 
 # chạy ứng dụng 
 
-python -m streamlit run app.py
+# python -m streamlit run app.py
