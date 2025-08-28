@@ -7,10 +7,10 @@ def get_connection():
     try:
         conn = mysql.connector.connect(
             host="127.0.0.1",       # host MySQL
-            port=3307,              # cổng MySQL
+            port=3306,              # cổng MySQL
             database="pneumonia_app_1",  # tên database
             user="root",            # user MySQL
-            password="123456"       # password MySQL
+            password=""       # password MySQL
         )
         if conn.is_connected():
             print("✅ Đã kết nối MySQL thành công!")
