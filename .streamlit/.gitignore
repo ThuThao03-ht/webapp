@@ -1,0 +1,27 @@
+# ============================
+# Các file config nhạy cảm
+# ============================
+.streamlit/secrets.toml
+
+# ============================
+# Dữ liệu upload / output tạm
+# ============================
+uploads/
+__pycache__/
+*.pyc
+*.log
+
+# ============================
+# File model / weight nặng
+# ============================
+*.pt
+*.joblib
+*.pkl
+
+# ============================
+# File/Folder hệ thống
+# ============================
+.DS_Store
+.venv/
+env/
+*.sqlite3
